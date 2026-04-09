@@ -9,7 +9,6 @@ frontend/.next/
 # Local environment and tooling
 .env
 backend/.env
-.tools/
 
 # OS files
 .DS_Store
