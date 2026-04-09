@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/vendor/
+
+# Build output
+frontend/.next/
+
+# Local environment and tooling
+.env
+backend/.env
+.tools/
+
+# OS files
+.DS_Store
